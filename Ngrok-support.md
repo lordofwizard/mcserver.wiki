@@ -12,9 +12,10 @@ Download and install ngrok.\
 sh <(curl -s https://raw.githubusercontent.com/lordofwizard/script/main/ngrok-dn)
 ```
 ---
-And that's it.. just reload the server and enjoy\
-Don't forget to restart the server...\
----
+### And that's it.. just reload the server and enjoy\
+### Don't forget to restart the server...\
+![rick](https://media.giphy.com/media/kbRb4eyCNC0aMz5x68/giphy.gif)
+
 
 
 
