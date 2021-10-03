@@ -31,7 +31,7 @@ cd server
 #$JAVA -Xmx28G -Xms15G -jar server.jar nogui
 # for 1.16 or lower uncomment this line
 java -Xmx28G -Xms15G -jar server.jar nogui
-``` \
+```
 basically change the `#` infront of some lines that's all.
-EASY RIGHT?
+EASY RIGHT?\
 ![gif](https://media.giphy.com/media/SRlPYgSodINGKST3ht/giphy.gif)
